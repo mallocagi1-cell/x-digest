@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://xdigest.cc/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://xdigest.cc/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://xdigest.cc/a/2026-10-21-anthropic.html</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://xdigest.cc/a/2026-10-21-beat.html</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://xdigest.cc/a/2026-10-21-spacex.html</loc><lastmod>2026-10-21</lastmod></url>
@@ -190,6 +190,9 @@
   <url><loc>https://xdigest.cc/a/2026-12-30-cftc-stock-perps-hype.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://xdigest.cc/a/2026-12-30-gold-equity-correlation.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://xdigest.cc/a/2026-12-30-us-trade-deficit-record.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://xdigest.cc/a/2026-12-31-cyber-chip-split.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://xdigest.cc/a/2026-12-31-dollar-rupiah-yuan.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://xdigest.cc/a/2026-12-31-fomc-minutes-2027-hikes.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://xdigest.cc/d/2026-10-21.html</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://xdigest.cc/d/2026-10-22.html</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://xdigest.cc/d/2026-10-23.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -253,4 +256,5 @@
   <url><loc>https://xdigest.cc/d/2026-12-28.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://xdigest.cc/d/2026-12-29.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://xdigest.cc/d/2026-12-30.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://xdigest.cc/d/2026-12-31.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
